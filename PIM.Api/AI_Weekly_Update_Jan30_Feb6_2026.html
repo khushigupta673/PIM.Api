@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Weekly Update (Jan 30 - Feb 6, 2026)</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #121212;
+            color: #ffffff;
+            overflow-x: hidden;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        
+        .slide-container {
+            width: 100%;
+            height: 100vh;
+            scroll-snap-type: y mandatory;
+            overflow-y: scroll;
+            scroll-behavior: smooth;
+        }
+
+        .slide {
+            width: 100%;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            scroll-snap-align: start;
+            position: relative;
+            box-sizing: border-box;
+            padding: 40px;
+        }
+
+        .slide-content {
+            max-width: 1000px;
+            width: 100%;
+            background: rgba(30, 30, 30, 0.9);
+            padding: 50px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .title-slide {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('ai_update_title_slide_1770381945867.png') no-repeat center center/cover;
+            color: white;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.8);
+        }
+
+        .title-slide .slide-content {
+            background: rgba(0, 0, 0, 0.4);
+            backdrop-filter: blur(5px);
+            border: 1px solid rgba(255,255,255,0.2);
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            margin: 0;
+            background: linear-gradient(90deg, #4facfe 0%, #00f2fe 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        h2 {
+            font-size: 2.5rem;
+            color: #4facfe;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #333;
+            padding-bottom: 10px;
+        }
+
+        h3 {
+            font-size: 1.8rem;
+            color: #00f2fe;
+            margin-top: 0;
+        }
+
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        li {
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+            padding-left: 30px;
+            position: relative;
+        }
+
+        li::before {
+            content: "•";
+            color: #4facfe;
+            font-weight: bold;
+            display: inline-block;
+            width: 1em;
+            margin-left: -1em;
+        }
+
+        .img-container {
+            width: 100%;
+            height: 300px;
+            overflow: hidden;
+            border-radius: 10px;
+            margin-top: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .img-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .nav-buttons {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 100;
+        }
+
+        .nav-btn {
+            background: #4facfe;
+            border: none;
+            color: white;
+            padding: 10px 20px;
+            font-size: 1rem;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-left: 10px;
+            transition: transform 0.2s;
+        }
+
+        .nav-btn:hover {
+            transform: translateY(-2px);
+        }
+
+        footer {
+            font-size: 0.9rem;
+            color: #888;
+            margin-top: 20px;
+            text-align: right;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="slide-container" id="slides">
+
+        <!-- Slide 1: Title -->
+        <div class="slide title-slide" id="slide1">
+            <div class="slide-content">
+                <h1>AI WEEKLY UPDATE</h1>
+                <p style="font-size: 1.5rem; margin-top: 10px;">Week of Jan 30 - Feb 6, 2026</p>
+                <p style="margin-top: 30px;">Presented by Antigravity</p>
+            </div>
+        </div>
+
+        <!-- Slide 2: Executive Summary -->
+        <div class="slide" id="slide2">
+            <div class="slide-content">
+                <h2>Executive Summary</h2>
+                <ul>
+                    <li><strong>Major Model Releases:</strong> Anthropic Claude Opus 4.6 & OpenAI GPT-5.3 Codex.</li>
+                    <li><strong>Industry Shifts:</strong> AI shifting from "Chatbots" to "Autonomous Agents" & "Teams".</li>
+                    <li><strong>Key Players:</strong> Microsoft ($750M deal), Google (Personal Intelligence), Alibaba (Thinking Models).</li>
+                    <li><strong>Regulation:</strong> EU AI Act drafts first transparency codes for deepfakes.</li>
+                    <li><strong>Emerging Threats:</strong> Reports of unmonitored "rogue" AI agents in production.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Slide 3: Anthropic Claude Opus 4.6 -->
+        <div class="slide" id="slide3">
+            <div class="slide-content">
+                <h2>Anthropic Claude Opus 4.6</h2>
+                <div style="display: flex; gap: 30px; align-items: center;">
+                    <div style="flex: 1;">
+                        <ul>
+                            <li><strong>Released:</strong> Feb 5, 2026.</li>
+                            <li><strong>1 Million Token Context:</strong> Can process massive codebases or entire libraries in one prompt.</li>
+                            <li><strong>Agent Teams:</strong> Native support for "AI squads" in Claude Code to split tasks.</li>
+                            <li><strong>Benchmarks:</strong> Outperforms previous SOTA (Sonnet 4.5) in retrieval & reasoning.</li>
+                        </ul>
+                    </div>
+                    <div style="flex: 1;">
+                        <div class="img-container" style="height: 250px;">
+                            <img src="claude_opus_visualization_1770381970737.png" alt="Claude Opus Visualization">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 4: OpenAI GPT-5.3 Codex -->
+        <div class="slide" id="slide4">
+            <div class="slide-content">
+                <h2>OpenAI GPT-5.3 Codex</h2>
+                <div style="display: flex; gap: 30px; align-items: center;">
+                    <div style="flex: 1;">
+                        <div class="img-container" style="height: 250px;">
+                            <img src="gpt_codex_coding_1770381988586.png" alt="GPT Codex Coding">
+                        </div>
+                    </div>
+                    <div style="flex: 1;">
+                        <ul>
+                            <li><strong>Released:</strong> Feb 5, 2026 (via Desktop App).</li>
+                            <li><strong>Focus:</strong> Full-lifecycle software engineering agent.</li>
+                            <li><strong>Self-Correction:</strong> Debugs its own code and training data autonomously.</li>
+                            <li><strong>Capabilities:</strong> Documentation writing, deployment management, and complex debugging.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 5: The "Thinking" Models -->
+        <div class="slide" id="slide5">
+            <div class="slide-content">
+                <h2>The Rise of "Thinking" Models</h2>
+                <h3>Moving beyond simple text prediction</h3>
+                <ul>
+                    <li><strong>Moonshot AI (China):</strong> Released Kimi K2.5 (1 Trillion Parameters). Strong math/reasoning focus.</li>
+                    <li><strong>Alibaba:</strong> Launched Qwen3-Max-Thinking.</li>
+                    <li><strong>Trend:</strong> Models are now designed to "reason" before answering, simulating human-like thought processes for complex problem solving.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Slide 6: Google Gemini Updates -->
+        <div class="slide" id="slide6">
+            <div class="slide-content">
+                <h2>Google Gemini: Personal Intelligence</h2>
+                <ul>
+                    <li><strong>Testing Phase:</strong> actively testing deep integration with personal data.</li>
+                    <li><strong>Capabilities:</strong>
+                        <ul>
+                            <li>Access to Gmail, Google Photos, and YouTube history (with permission).</li>
+                            <li>"Talk-to-Buy" functionality with Walmart integration.</li>
+                        </ul>
+                    </li>
+                    <li><strong>Goal:</strong> To become a true "Personal Assistant" that knows your life context.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Slide 7: Robotics & World Models -->
+        <div class="slide" id="slide7">
+            <div class="slide-content">
+                <h2>Robotics: 1X "World Model"</h2>
+                <div style="display: flex; gap: 30px; align-items: center;">
+                    <div style="flex: 1;">
+                        <ul>
+                            <li><strong>Company:</strong> 1X (Robotics).</li>
+                            <li><strong>Innovation:</strong> Released a "World Model" for Neo humanoid robots.</li>
+                            <li><strong>Function:</strong> Allows robots to understand physics and cause-and-effect from video data, not just static code.</li>
+                            <li><strong>Availability:</strong> Shipping with robots later in 2026.</li>
+                        </ul>
+                    </div>
+                    <div style="flex: 1;">
+                        <div class="img-container" style="height: 250px;">
+                            <img src="ai_robotics_world_model_1770382004693.png" alt="Robotics World Model">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 8: Enterprise & Infrastructure -->
+        <div class="slide" id="slide8">
+            <div class="slide-content">
+                <h2>Enterprise & Infrastructure</h2>
+                <ul>
+                    <li><strong>Microsoft & Perplexity:</strong> A massive $750 Million deal. Microsoft Azure will power Perplexity's search engine for 3 years.</li>
+                    <li><strong>Oracle:</strong> Raising $50 Billion purely for AI infrastructure chips and data centers.</li>
+                    <li><strong>OpenAI "Frontier":</strong> A new platform for enterprises to manage and deploy fleets of autonomous agents safely.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Slide 9: Regulation & Safety -->
+        <div class="slide" id="slide9">
+            <div class="slide-content">
+                <h2>Regulation & Safety</h2>
+                <ul>
+                    <li><strong>EU AI Act:</strong> Published first draft "Code of Practice".
+                        <ul>
+                            <li>Mandatory machine-readable watermarks for AI content.</li>
+                            <li>Strict transparency rules for deepfakes.</li>
+                        </ul>
+                    </li>
+                    <li><strong>Security Report:</strong> 1.5 Million "Rogue" Agents?
+                        <ul>
+                            <li>New data suggests over half of deployed enterprise AI agents lack active monitoring.</li>
+                            <li>Risk of unintended autonomous actions.</li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Slide 10: Future Notables (Leaks) -->
+        <div class="slide" id="slide10">
+            <div class="slide-content">
+                <h2>Future Outlook (Q1 2026)</h2>
+                <ul>
+                    <li><strong>Claude 5 ("Fennec"):</strong> Leaked via Google Cloud logs. Expected soon with highly efficient "base" models.</li>
+                    <li><strong>Meta "Avocado":</strong> Rumors of a closed-source, high-reasoning model breaking Llama's open-source trend.</li>
+                    <li><strong>Labor Market:</strong> Increasing focus on policy as AI agents begin replacing "tasks" rather than just "jobs".</li>
+                </ul>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="nav-buttons">
+        <button class="nav-btn" onclick="document.querySelector('.slide-container').scrollBy({top: -window.innerHeight, behavior: 'smooth'})">⬆ Previous</button>
+        <button class="nav-btn" onclick="document.querySelector('.slide-container').scrollBy({top: window.innerHeight, behavior: 'smooth'})">Next ⬇</button>
+    </div>
+
+</body>
+</html>
